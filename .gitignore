@@ -1,0 +1,8 @@
+# Archivos de registro y temporales
+*.log
+temp/
+*.tmp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
